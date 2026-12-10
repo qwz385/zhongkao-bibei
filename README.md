@@ -60,3 +60,12 @@ KEYSTORE=/path/to/release.keystore KEYSTORE_PASSWORD=xxxx ./build.sh
 ## 许可证
 
 MIT，见 [LICENSE](LICENSE)。
+
+## 打赏
+
+如果这个 App 对你有帮助，欢迎请作者喝杯奶茶 ☕
+
+<p>
+  <img src="donate-wechat.jpg" width="260" alt="微信收款码">
+  <img src="donate-alipay.jpg" width="260" alt="支付宝收款码">
+</p>
