@@ -63,7 +63,7 @@ MIT，见 [LICENSE](LICENSE)。
 
 ## 打赏
 
-如果这个 App 对你有帮助，欢迎请作者喝杯奶茶 ☕
+干货不易，觉得有用就支持一下吧 ❤️
 
 <p>
   <img src="donate-wechat.jpg" width="260" alt="微信收款码">
