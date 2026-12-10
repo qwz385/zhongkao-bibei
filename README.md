@@ -1,5 +1,9 @@
 # 中考必备
 
+## 📥 下载安装包
+
+**[点击下载最新版 APK](https://github.com/qwz385/zhongkao-bibei/releases/latest)**（安卓手机下载后直接安装；打不开上面的链接就到仓库右侧 Releases 里下载）
+
 一个给初中生用的中考复习安卓 App：九科考点、历史时间线、刷题与错题本，全部装在一个 WebView 单文件页面里，不用 Gradle 就能构建。
 
 ## 功能
